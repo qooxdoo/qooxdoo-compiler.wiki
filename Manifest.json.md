@@ -42,6 +42,12 @@
     "css": [
       "styles/style.css"
     ]
+  },
+ "requires": 
+  {
+     "qooxdoo-sdk": "^6.0.0-alpha",
+     "qooxdoo-compiler": "^0.2.40",
+     "qooxdoo/contrib": "^0.1.1"
   }
 }
 ```
@@ -72,3 +78,14 @@
   * **externalResources**: Static Javascript and CSS files that shall be always included without further processing by qooxdoo. All paths are relative to the resource folder stated in the "provides" section.
   * **script**: Array of javascript files.
   * **css**: Array of css files.
+
+
+  * **externalResources**: Static Javascript and CSS files that shall be always included without further processing by qooxdoo. All paths are relative to the resource folder stated in the "provides" section.
+  * **script**: Array of javascript files.
+  * **css**: Array of css files.
+-   **requires**: a list of of needed libraries and contribs. Format is 
+     `contrib_uri`: `needed_version` where `needed_version` is a semver compatible version description.
+     
+     Special handling for:
+     * qooxdoo-sdk: This checks the version of the used qooxdoo sdk.
+     * qooxdoo-compiler: This checks the version of the used qooxdoo compiler.
