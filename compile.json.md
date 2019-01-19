@@ -18,6 +18,11 @@
             "exclude": [ "qx.util.format.NumberFormat" ]
         }
     ],
+
+    "bundle": {
+       "include": [ "qx.*", "myapp.some.package.*" ],
+       "exclude": [ "qx.util.*" ]
+    },
     
     /** Targets */
    targets: [
