@@ -4,7 +4,7 @@ The new release is trying to achieve two things at the same time: deliver great 
 
 There are a few things that are still in flux and need to settle before we go into Beta with the new framework code and the new toolchain, so if you aren't keen on living on the bleeding edge, you might want to wait for the Beta-releases to be published before you dive into the world of version 6. We will make sure to have tutorials ready that describe the upgrade process. 
 
-The remainder of this post is for people who have already been working with the recent Alpha releases and contains information about what has already changed and what will likely change before Beta. We will put deprecation notices in the post, too.
+The remainder of this post is for people who have already been working with the recent Alpha releases and contains information about what has already changed and what will likely change before Beta. We will put deprecation notices in the code, too.
 
 # NPM package name changes
 
