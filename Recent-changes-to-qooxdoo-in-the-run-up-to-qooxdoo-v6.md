@@ -12,7 +12,7 @@ As anyone familiar with the current master branch knows, we're in the process of
 
 So far, there have been three different NPM packages: "qooxdoo", which contains qooxdoo features which can be used on the server (such as the qooxdoo class and property system), "qooxdoo-sdk", which contains the framework code, and "qooxdoo-compiler". As of today, we have repackaged that code in two scoped NPM modules: 
 
- - `@qooxdoo/framework`: the framework classes and the built server package which can be used in NodeJS-scripts via `require("qooxdoo");`
+ - `@qooxdoo/framework`: the framework classes and the built server package which can be used in NodeJS-scripts via `require("@qooxdoo/framework");`
  - `@qooxdoo/compiler`: the compiler and the CLI
 
 
