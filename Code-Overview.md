@@ -1,3 +1,5 @@
+**NOTE** This is out of date but has some relevance, class names have changed for example but the general info is still correct
+
 QxCompiler is API based so the easiest way to get started is to checkout the demos in demos/js (the demos/json folder is for compiling via the CLI, but the CLI uses the same code as demos/js so it’s probably easier to get started with).  
 
 The principals are that there are targets (`qxcompiler.targets.*`) for source, build, etc (eg `qxcompiler.targets.SourceTarget`etc), libraries to be scanned for code (`qxcompiler.Library`), and a maker (eg `qxcompiler.makers.AppMaker`) which runs the whole process of building the application(s).  
